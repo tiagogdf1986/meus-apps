@@ -4,7 +4,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 
 | App | Versão | Arquivo |
 |---|---|---|
-| Meus Apps | 1.1 | [meusapps-1.1.apk](apks/meusapps-1.1.apk) |
+| Meus Apps | 1.2 | [meusapps-1.2.apk](apks/meusapps-1.2.apk) |
 | Rumo GPS | 1.2 | [rumo-1.2.apk](apks/rumo-1.2.apk) |
 | Ritmo | 1.6 | [ritmo-1.6.apk](apks/ritmo-1.6.apk) |
 | Prosa | 1.0 | [prosa-1.0.apk](apks/prosa-1.0.apk) |
