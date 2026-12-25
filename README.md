@@ -5,7 +5,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | App | Versão | Arquivo |
 |---|---|---|
 | Meus Apps | 1.3 | [meusapps-1.3.apk](apks/meusapps-1.3.apk) |
-| Rumo GPS | 1.5 | [rumo-1.5.apk](apks/rumo-1.5.apk) |
+| Rumo GPS | 1.6 | [rumo-1.6.apk](apks/rumo-1.6.apk) |
 | Ritmo | 1.8 | [ritmo-1.8.apk](apks/ritmo-1.8.apk) |
 | Prosa | 1.4 | [prosa-1.4.apk](apks/prosa-1.4.apk) |
 | Vaivém FC | 1.7 | [vaivem-1.7.apk](apks/vaivem-1.7.apk) |
