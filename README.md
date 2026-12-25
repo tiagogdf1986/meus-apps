@@ -12,6 +12,6 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Foto Registro | 2.2 | [foto-2.2.apk](apks/foto-2.2.apk) |
 | Agenda Certa | 1.1 | [agenda-1.1.apk](apks/agenda-1.1.apk) |
 | Minhas Contas | 3.1 | [contas-3.1.apk](apks/contas-3.1.apk) |
-| Controle de Fazendas | 1.10 | [fazendas-1.10.apk](apks/fazendas-1.10.apk) |
+| Controle de Fazendas | 1.11 | [fazendas-1.11.apk](apks/fazendas-1.11.apk) |
 
 A lista é assinada: uma alteração feita à mão é recusada pelo aplicativo.
