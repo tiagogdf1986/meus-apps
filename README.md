@@ -9,7 +9,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Ritmo | 1.9 | [ritmo-1.9.apk](apks/ritmo-1.9.apk) |
 | Prosa | 1.4 | [prosa-1.4.apk](apks/prosa-1.4.apk) |
 | Vaivém FC | 1.7 | [vaivem-1.7.apk](apks/vaivem-1.7.apk) |
-| Baú | 1.3 | [bau-1.3.apk](apks/bau-1.3.apk) |
+| Baú | 1.4 | [bau-1.4.apk](apks/bau-1.4.apk) |
 | Agenda Certa | 1.1 | [agenda-1.1.apk](apks/agenda-1.1.apk) |
 | Minhas Contas | 3.1 | [contas-3.1.apk](apks/contas-3.1.apk) |
 | Controle de Fazendas | 1.13 | [fazendas-1.13.apk](apks/fazendas-1.13.apk) |
