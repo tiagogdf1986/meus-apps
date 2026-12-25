@@ -8,7 +8,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Rumo GPS | 1.5 | [rumo-1.5.apk](apks/rumo-1.5.apk) |
 | Ritmo | 1.8 | [ritmo-1.8.apk](apks/ritmo-1.8.apk) |
 | Prosa | 1.4 | [prosa-1.4.apk](apks/prosa-1.4.apk) |
-| Vaivém FC | 1.6 | [vaivem-1.6.apk](apks/vaivem-1.6.apk) |
+| Vaivém FC | 1.7 | [vaivem-1.7.apk](apks/vaivem-1.7.apk) |
 | Foto Registro | 2.2 | [foto-2.2.apk](apks/foto-2.2.apk) |
 | Agenda Certa | 1.1 | [agenda-1.1.apk](apks/agenda-1.1.apk) |
 | Minhas Contas | 3.1 | [contas-3.1.apk](apks/contas-3.1.apk) |
