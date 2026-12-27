@@ -11,7 +11,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Elenco FC | 1.12 | [vaivem-1.12.apk](apks/vaivem-1.12.apk) |
 | Baú | 1.11 | [bau-1.11.apk](apks/bau-1.11.apk) |
 | Pole | 1.0 | [pole-1.0.apk](apks/pole-1.0.apk) |
-| Minhas Contas | 3.9 | [contas-3.9.apk](apks/contas-3.9.apk) |
+| Minhas Contas | 3.10 | [contas-3.10.apk](apks/contas-3.10.apk) |
 | Controle de Fazendas | 1.16 | [fazendas-1.16.apk](apks/fazendas-1.16.apk) |
 
 A lista é assinada: uma alteração feita à mão é recusada pelo aplicativo.
