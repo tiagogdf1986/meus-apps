@@ -10,7 +10,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Prosa | 2.3 | [prosa-2.3.apk](apks/prosa-2.3.apk) |
 | Elenco FC | 2.0.1 | [vaivem-2.0.1.apk](apks/vaivem-2.0.1.apk) |
 | Baú | 2.1.1 | [bau-2.1.1.apk](apks/bau-2.1.1.apk) |
-| Pole | 1.0.2 | [pole-1.0.2.apk](apks/pole-1.0.2.apk) |
+| Pole | 1.1 | [pole-1.1.apk](apks/pole-1.1.apk) |
 | Conta Certa | 1.1 | [conta-1.1.apk](apks/conta-1.1.apk) |
 | Minhas Contas | 4.0.1 | [contas-4.0.1.apk](apks/contas-4.0.1.apk) |
 | Controle de Fazendas | 2.0.1 | [fazendas-2.0.1.apk](apks/fazendas-2.0.1.apk) |
