@@ -7,7 +7,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Meus Apps | 1.7.1 | [meusapps-1.7.1.apk](apks/meusapps-1.7.1.apk) |
 | Rumo GPS | 2.1 | [rumo-2.1.apk](apks/rumo-2.1.apk) |
 | Ritmo | 2.2 | [ritmo-2.2.apk](apks/ritmo-2.2.apk) |
-| Prosa | 2.3 | [prosa-2.3.apk](apks/prosa-2.3.apk) |
+| Prosa | 2.3.1 | [prosa-2.3.1.apk](apks/prosa-2.3.1.apk) |
 | Elenco FC | 2.0.1 | [vaivem-2.0.1.apk](apks/vaivem-2.0.1.apk) |
 | Baú | 2.1.1 | [bau-2.1.1.apk](apks/bau-2.1.1.apk) |
 | Pole | 1.1 | [pole-1.1.apk](apks/pole-1.1.apk) |
