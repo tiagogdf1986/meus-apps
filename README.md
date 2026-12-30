@@ -12,7 +12,7 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Baú | 2.1.1 | [bau-2.1.1.apk](apks/bau-2.1.1.apk) |
 | Pole | 1.1 | [pole-1.1.apk](apks/pole-1.1.apk) |
 | Conta Certa | 1.1 | [conta-1.1.apk](apks/conta-1.1.apk) |
-| Trilha | 1.4 | [trilha-1.4.apk](apks/trilha-1.4.apk) |
+| Trilha | 1.4.1 | [trilha-1.4.1.apk](apks/trilha-1.4.1.apk) |
 | Minhas Contas | 4.0.1 | [contas-4.0.1.apk](apks/contas-4.0.1.apk) |
 | Controle de Fazendas | 2.0.1 | [fazendas-2.0.1.apk](apks/fazendas-2.0.1.apk) |
 
