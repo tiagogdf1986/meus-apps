@@ -14,5 +14,6 @@ Aplicativos Android de uso pessoal. O app **Meus Apps** lê `versoes.json` e atu
 | Conta Certa | 1.1 | [conta-1.1.apk](apks/conta-1.1.apk) |
 | Minhas Contas | 4.0.1 | [contas-4.0.1.apk](apks/contas-4.0.1.apk) |
 | Controle de Fazendas | 2.0.1 | [fazendas-2.0.1.apk](apks/fazendas-2.0.1.apk) |
+| Trilha | 1.0 | [trilha-1.0.apk](apks/trilha-1.0.apk) |
 
 A lista é assinada: uma alteração feita à mão é recusada pelo aplicativo.
